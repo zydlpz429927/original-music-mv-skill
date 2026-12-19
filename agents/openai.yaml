@@ -1,0 +1,4 @@
+interface:
+  display_name: "原创音乐与电影级MV制作"
+  short_description: "零基础原创歌曲、跨平台音乐AI提示词、成曲试听及电影级MV制作"
+  default_prompt: "使用 $original-music-mv-skill，我是音乐小白，先根据我的主题提供原创歌曲方向，再为我使用的音乐AI输出可直接粘贴的指令。"
